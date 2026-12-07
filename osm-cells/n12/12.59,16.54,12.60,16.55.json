@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.59,"west":16.54,"north":12.6,"east":16.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/390039985",12.59507,16.54988,"","amenity/hospital"],["node/3831166357",12.59509,16.54992,"Centre de Santé de Moyto","amenity/clinic"]]}
