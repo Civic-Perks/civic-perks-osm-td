@@ -4,61 +4,70 @@
   "iso": "TD",
   "name": "Chad"
  },
- "at": "2026-12-07T19:46:50Z",
+ "at": "2026-12-23T11:09:44Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 26680,
+ "count": 26682,
  "parts": [
   {
    "file": "places/part-0001.json",
    "count": 11737,
-   "bytes": 899860,
+   "bytes": 899761,
    "south": 6.3225,
-   "north": 13.6499
+   "north": 13.6498
   },
   {
    "file": "places/part-0002.json",
-   "count": 12551,
-   "bytes": 899727,
-   "south": 13.6499,
-   "north": 17.8488
+   "count": 12550,
+   "bytes": 899766,
+   "south": 13.6497,
+   "north": 17.8487
   },
   {
    "file": "places/part-0003.json",
-   "count": 2392,
-   "bytes": 167717,
-   "south": 17.8488,
+   "count": 2395,
+   "bytes": 167939,
+   "south": 17.8486,
    "north": 23.452
   }
  ],
- "bytes": 1967304,
+ "bytes": 1967466,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 22671,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 13589,
-    "bytes": 899742,
+    "bytes": 899739,
     "south": 7.5069,
     "north": 12.9774
    },
    {
     "file": "cities/part-0002.json",
     "count": 9082,
-    "bytes": 621068,
+    "bytes": 621065,
     "south": 12.9776,
     "north": 23.3122
    }
   ],
-  "bytes": 1520810,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 1520804
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:09:44Z",
+  "count": 105,
+  "routes": 1,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-td",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 12310
+ "cells": 12308
 }
